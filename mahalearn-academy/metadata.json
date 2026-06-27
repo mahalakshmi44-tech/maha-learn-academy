@@ -1,0 +1,6 @@
+{
+  "name": "MahaLearn Academy",
+  "description": "An interactive landing page and course management platform for MahaLearn Academy, featuring premium courses, responsive bento grid features, and campus exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
